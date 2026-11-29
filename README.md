@@ -150,6 +150,7 @@ solutions
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ketki-mude/LeetCode/tree/master/0146-lru-cache) |
+| [0203-remove-linked-list-elements](https://github.com/ketki-mude/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ketki-mude/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Design
 |  |
@@ -230,4 +231,8 @@ solutions
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ketki-mude/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/ketki-mude/LeetCode/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
