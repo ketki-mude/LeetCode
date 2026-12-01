@@ -171,18 +171,21 @@ solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ketki-mude/LeetCode/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/ketki-mude/LeetCode/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/ketki-mude/LeetCode/tree/master/0739-daily-temperatures) |
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/ketki-mude/LeetCode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ketki-mude/LeetCode/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/ketki-mude/LeetCode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ketki-mude/LeetCode/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -193,6 +196,7 @@ solutions
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/ketki-mude/LeetCode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ketki-mude/LeetCode/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ketki-mude/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
