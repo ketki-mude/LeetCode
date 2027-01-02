@@ -7,27 +7,29 @@
 class Solution:
     def invertTree(self, root: TreeNode | None) -> TreeNode | None:
         
-        if not root:
-            return None
+        def invertrecursion(root):
 
-        node=deque()
+            if not root:
+                return
 
-        node.append(root)
+            invertrecursion(root.left)
+            invertrecursion(root.right)
 
-        while node:
+            #swap logic  
+            temp=root.left
+            root.left=root.right
+            root.right=temp
 
-            element=node.popleft()
-               
-            temp=element.left
-            element.left=element.right
-            element.right=temp
 
-            if element.left:
-                node.append(element.left)
-            if element.right:
-                node.append(element.right)
-
+        invertrecursion(root)
         return root
+
+
+        
+
+        
+
+  
 
 
 
